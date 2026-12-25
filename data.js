@@ -50,7 +50,7 @@ const SITE_DATA = {
       zoomOutLabel: "Thu nhỏ",
       resetZoomLabel: "Đặt lại tỉ lệ",
       backToTopLabel: "Lên đầu trang",
-      heroCta: "Khám phá 49 khoảnh khắc ↓",
+      heroCta: "Khám phá 48 khoảnh khắc ↓",
       heroEyebrow: "Bình Dương · Triển lãm ảnh online",
       videoTitle: "Video giới thiệu trường",
       videoOpenLink: "Mở trên Google Drive ↗"
@@ -430,7 +430,7 @@ const SITE_DATA = {
       }
     },
 
-    /* --- 04. Đặc sắc / 校园特色 (14) --- */
+    /* --- 04. Đặc sắc / 校园特色 (13) --- */
     {
       id: "ds-01",
       category: "dac-sac",
@@ -559,19 +559,6 @@ const SITE_DATA = {
       note: {
         zh: "墙上有老照片，桌子上有小房子模型。",
         vi: "Ảnh tư liệu đen trắng treo cạnh mô hình Chùa Một Cột."
-      }
-    },
-    {
-      id: "ds-11",
-      category: "dac-sac",
-      src: "assets/04-dac-sac/11-tranh-phan-bac-ho.jpg",
-      title: {
-        zh: "黑板画",
-        vi: "Tranh vẽ phấn"
-      },
-      note: {
-        zh: "学生们在黑板上画的画。",
-        vi: "Bức tranh Bác Hồ với thanh niên vẽ bằng phấn trên bảng lớp."
       }
     },
     {
