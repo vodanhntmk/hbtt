@@ -300,12 +300,12 @@ const SITE_DATA = {
       category: "khuon-vien",
       src: "assets/02-khuon-vien/08-hanh-lang-lop-hoc.jpg",
       title: {
-        zh: "教室外面",
-        vi: "Hành lang lớp 11.8"
+        zh: "走廊",
+        vi: "Hành lang"
       },
       note: {
-        zh: "这是11.8班外面的走廊。",
-        vi: "Hành lang trước dãy lớp 11.8 lúc giờ nghỉ."
+        zh: "教室外面的走廊。",
+        vi: "Hành lang trước dãy lớp học lúc giờ nghỉ."
       }
     },
     {
