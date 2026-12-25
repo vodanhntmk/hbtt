@@ -701,35 +701,29 @@ button:focus-visible,
   color: var(--text);
 }
 
-/* Classic padding-top 16:9 container (fixes iOS Safari & Android Chrome iframe sizing) */
+/* Native HTML5 Video Frame — clean, centered, 100% mobile compatible */
 .intro-video-frame {
   position: relative;
   display: block;
   width: 100%;
   max-width: 100%;
-  height: 0;
-  padding-top: 56.25%;
   margin: 0 auto;
   border-radius: 22px;
   overflow: hidden;
   background-color: #161211;
   border: 1px solid var(--hairline);
   box-shadow: var(--elev-card-hover);
-  -webkit-mask-image: -webkit-radial-gradient(white, black);
 }
 
-.intro-video-frame iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
+.intro-video-player {
   display: block;
-  width: 100% !important;
-  height: 100% !important;
-  max-width: 100% !important;
-  max-height: 100% !important;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background-color: #161211;
   border: 0;
   margin: 0;
-  padding: 0;
 }
 
 @media (max-width: 639px) {
