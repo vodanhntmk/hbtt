@@ -49,7 +49,7 @@ const SITE_DATA = {
       zoomOutLabel: "Thu nhỏ",
       resetZoomLabel: "Đặt lại tỉ lệ",
       backToTopLabel: "Lên đầu trang",
-      heroCta: "Khám phá 45 khoảnh khắc ↓",
+      heroCta: "Khám phá 47 khoảnh khắc ↓",
       heroEyebrow: "Bình Dương · Triển lãm ảnh online",
       videoTitle: "Video giới thiệu trường"
     }
@@ -80,6 +80,19 @@ const SITE_DATA = {
       description: {
         zh: "学校有49间教室、15间实训室，还有很多树和图书馆。",
         vi: "Trường có 49 phòng học, 15 phòng thực hành, nhiều cây xanh và thư viện."
+      }
+    },
+    {
+      id: "dong-phuc",
+      folder: "assets/03-dong-phuc/",
+      icon: "uniform",
+      name: {
+        zh: "校服",
+        vi: "Đồng phục"
+      },
+      description: {
+        zh: "从开校到现在，学校一共换了3次校服。",
+        vi: "Từ ngày mở trường đến nay, đồng phục đã đổi 3 lần."
       }
     },
     {
@@ -339,12 +352,12 @@ const SITE_DATA = {
       category: "khuon-vien",
       src: "assets/02-khuon-vien/12-gio-hoc-tren-lop.jpg",
       title: {
-        zh: "教室里上课",
-        vi: "Giờ học nhóm"
+        zh: "学生在图书馆看书",
+        vi: "Học sinh đọc sách trong thư viện"
       },
       note: {
-        zh: "学生们坐在教室里一起学习。",
-        vi: "Các bạn ngồi thảo luận nhóm ngay trong lớp học."
+        zh: "学生们坐在图书馆里看书。",
+        vi: "Các bạn học sinh ngồi đọc sách trong thư viện trường."
       }
     },
     {
@@ -371,6 +384,34 @@ const SITE_DATA = {
       note: {
         zh: "学生们在桌子上放了书和画。",
         vi: "Bàn để sách và tranh vẽ trang trí trong lớp."
+      }
+    },
+
+    /* --- 03. Đồng phục / 校服 (2) --- */
+    {
+      id: "dp-01",
+      category: "dong-phuc",
+      src: "assets/03-dong-phuc/01-dong-phuc-chup-ky-yeu.jpg",
+      title: {
+        zh: "学校第一种校服",
+        vi: "Đồng phục đầu tiên của trường"
+      },
+      note: {
+        zh: "这是学校的第一种校服。",
+        vi: "Mẫu đồng phục đầu tiên của trường."
+      }
+    },
+    {
+      id: "dp-02",
+      category: "dong-phuc",
+      src: "assets/03-dong-phuc/03-dong-phuc-doi-thi-tieng-anh.jpg",
+      title: {
+        zh: "另外两种校服",
+        vi: "Hai bộ đồng phục còn lại"
+      },
+      note: {
+        zh: "这是学校的另外两种校服。",
+        vi: "Hai mẫu đồng phục còn lại của trường."
       }
     },
 

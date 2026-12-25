@@ -1367,10 +1367,12 @@ button:focus-visible,
   display: none;
 }
 
-/* --- 03. Đồng phục: 3 Tall Portrait Lookbook Cards --- */
+/* --- 03. Đồng phục: 2 Tall Portrait Lookbook Cards (Balanced & Centered) --- */
 .layout-lookbook {
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(16px, 2.4vw, 28px);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 780px;
+  margin: 0 auto;
+  gap: clamp(18px, 2.6vw, 32px);
 }
 
 @media (max-width: 639px) {
