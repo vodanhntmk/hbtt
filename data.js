@@ -28,8 +28,7 @@ const SITE_DATA = {
       backToTopLabel: "回到顶部",
       heroCta: "开始浏览 ↓",
       heroEyebrow: "平阳 · 网上照片展",
-      videoTitle: "学校视频",
-      videoOpenLink: "打开原视频 ↗"
+      videoTitle: "学校视频"
     },
     vi: {
       pageTitle: "THPT Nguyễn Thị Minh Khai – Nơi chắp cánh ước mơ",
@@ -52,8 +51,7 @@ const SITE_DATA = {
       backToTopLabel: "Lên đầu trang",
       heroCta: "Khám phá 48 khoảnh khắc ↓",
       heroEyebrow: "Bình Dương · Triển lãm ảnh online",
-      videoTitle: "Video giới thiệu trường",
-      videoOpenLink: "Mở trên Google Drive ↗"
+      videoTitle: "Video giới thiệu trường"
     }
   },
 
