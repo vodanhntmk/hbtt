@@ -27,7 +27,9 @@ const SITE_DATA = {
       resetZoomLabel: "重置大小",
       backToTopLabel: "回到顶部",
       heroCta: "开始浏览 ↓",
-      heroEyebrow: "平阳 · 网上照片展"
+      heroEyebrow: "平阳 · 网上照片展",
+      videoTitle: "学校视频",
+      videoOpenLink: "打开原视频 ↗"
     },
     vi: {
       pageTitle: "THPT Nguyễn Thị Minh Khai – Nơi chắp cánh ước mơ",
@@ -48,8 +50,10 @@ const SITE_DATA = {
       zoomOutLabel: "Thu nhỏ",
       resetZoomLabel: "Đặt lại tỉ lệ",
       backToTopLabel: "Lên đầu trang",
-      heroCta: "Khám phá 50 khoảnh khắc ↓",
-      heroEyebrow: "Bình Dương · Triển lãm ảnh online"
+      heroCta: "Khám phá 49 khoảnh khắc ↓",
+      heroEyebrow: "Bình Dương · Triển lãm ảnh online",
+      videoTitle: "Video giới thiệu trường",
+      videoOpenLink: "Mở trên Google Drive ↗"
     }
   },
 
@@ -157,7 +161,7 @@ const SITE_DATA = {
   ],
 
   photos: [
-    /* --- 01. Lịch sử / 学校历史 (4) --- */
+    /* --- 01. Lịch sử / 学校历史 (3) --- */
     {
       id: "ls-01",
       category: "lich-su",
@@ -184,20 +188,6 @@ const SITE_DATA = {
       note: {
         zh: "老师们和四个证书一起拍照（2026年7月30日）。",
         vi: "Thầy cô và đại biểu chụp cạnh 4 bằng công nhận (30/07/2026)."
-      }
-    },
-    {
-      id: "ls-03",
-      category: "lich-su",
-      yearTag: { zh: "2026", vi: "2026" },
-      src: "assets/01-lich-su/03-le-nhan-bang-2026-toan-canh.jpg",
-      title: {
-        zh: "2026年证书展示",
-        vi: "Bằng công nhận ngày 30/07/2026"
-      },
-      note: {
-        zh: "2026年7月30日，台上放着四个证书。",
-        vi: "4 bằng công nhận Chuẩn quốc gia mức độ 1 và Kiểm định cấp độ 2."
       }
     },
     {

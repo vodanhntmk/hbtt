@@ -44,6 +44,8 @@
   const heroBgImgEl = document.getElementById("hero-bg-img");
   const heroContentEl = document.getElementById("hero-content");
   const heroScrollHintEl = document.getElementById("hero-scroll-hint");
+  const introVideoTitleEl = document.getElementById("intro-video-title");
+  const introVideoLinkEl = document.getElementById("intro-video-link");
   const schoolTitleEl = document.getElementById("school-title");
   const langSwitchEl = document.getElementById("lang-switch");
   const langThumbEl = document.getElementById("lang-thumb");
@@ -105,6 +107,8 @@
     document.title = strings.pageTitle;
 
     schoolTitleEl.textContent = strings.schoolName;
+    if (introVideoTitleEl) introVideoTitleEl.textContent = strings.videoTitle;
+    if (introVideoLinkEl) introVideoLinkEl.textContent = strings.videoOpenLink;
     footerLineEl.textContent = strings.footer;
 
     lightboxCloseBtn.setAttribute("aria-label", strings.closeLabel);
