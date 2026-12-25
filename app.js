@@ -448,20 +448,19 @@
         entries.forEach((entry) => {
           const el = entry.target;
           if (entry.isIntersecting && entry.intersectionRatio >= 0.08) {
-            const delay = Math.min(batchIdx * 50, 250);
+            const delay = Math.min(batchIdx * 55, 330);
             batchIdx += 1;
-            setTimeout(() => {
-              el.classList.add("is-visible");
-            }, delay);
+            el.style.setProperty("--reveal-delay", `${delay}ms`);
+            el.classList.add("is-visible");
           } else if (!entry.isIntersecting && entry.intersectionRatio === 0) {
-            // Soft hysteresis reset when fully off-screen so scrolling back gently re-reveals
+            el.style.setProperty("--reveal-delay", "0ms");
             el.classList.remove("is-visible");
             el.classList.remove("is-tilting");
             el.style.transform = "";
           }
         });
       },
-      { threshold: [0, 0.15, 0.35], rootMargin: "0px 0px -20px 0px" }
+      { threshold: [0, 0.12, 0.3], rootMargin: "0px 0px -18px 0px" }
     );
 
     cards.forEach((card) => cardObserver.observe(card));

@@ -1176,20 +1176,43 @@ button:focus-visible,
   box-shadow: var(--elev-card);
   padding: 0;
   overflow: hidden;
+  opacity: 0;
+  transform: translate3d(0, 34px, 0) scale(0.94);
+  transform-style: preserve-3d;
   transition:
-    opacity 0.85s var(--ease-out-expo),
-    transform 0.85s var(--ease-out-expo),
+    opacity 0.72s var(--ease-out-expo) var(--reveal-delay, 0ms),
+    transform 0.78s var(--ease-out-expo) var(--reveal-delay, 0ms),
     box-shadow 0.3s ease,
     border-color 0.25s ease,
     background-color 0.9s ease;
   will-change: transform, opacity;
-  opacity: 0;
-  transform: translateY(36px) scale(0.97);
 }
 
 .photo-card.is-visible {
   opacity: 1;
-  transform: translateY(0) scale(1);
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+.photo-card.is-visible .photo-img.is-loaded {
+  transform: scale(1);
+}
+
+.photo-card:not(.is-visible) .photo-img {
+  transform: scale(1.09);
+}
+
+/* Soft caption stagger slightly behind the photo unveil */
+.photo-card .photo-caption {
+  opacity: 0;
+  transform: translate3d(0, 10px, 0);
+  transition:
+    opacity 0.55s var(--ease-out-expo) calc(var(--reveal-delay, 0ms) + 120ms),
+    transform 0.6s var(--ease-out-expo) calc(var(--reveal-delay, 0ms) + 120ms);
+}
+
+.photo-card.is-visible .photo-caption {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
 }
 
 .photo-card.is-tilting {
