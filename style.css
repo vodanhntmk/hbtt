@@ -350,10 +350,33 @@ button:focus-visible,
   -webkit-backdrop-filter: blur(10px);
 }
 
-@media (max-width: 639px) {
+@media (max-width: 767px) {
+  /* Crisp 60fps mobile scrolling: avoid expensive per-card & full-screen blur passes */
   .ambient-shape {
-    opacity: calc(var(--amb-opacity) * 0.45);
-    filter: blur(42px);
+    opacity: calc(var(--amb-opacity) * 0.42);
+    filter: blur(28px);
+    animation-duration: 28s;
+  }
+
+  [data-theme="dark"] .photo-card,
+  [data-theme="dark"] .bento-tile,
+  [data-theme="dark"] .stat-chip {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+    background-color: #261C1A;
+  }
+
+  .photo-card {
+    will-change: auto;
+    transition:
+      opacity 0.5s var(--ease-out-expo),
+      transform 0.5s var(--ease-out-expo),
+      box-shadow 0.2s ease,
+      border-color 0.2s ease;
+  }
+
+  .photo-img {
+    transition: opacity 0.28s ease;
   }
 }
 

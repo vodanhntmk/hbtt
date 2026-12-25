@@ -525,12 +525,12 @@ const SITE_DATA = {
       category: "dac-sac",
       src: "assets/04-dac-sac/09-goc-5-dieu-bac-ho-day.jpg",
       title: {
-        zh: "班里的文化墙",
-        vi: "Góc 5 Điều Bác Hồ dạy"
+        zh: "胡志明文化空间",
+        vi: "Không gian văn hóa Hồ Chí Minh"
       },
       note: {
         zh: "学生们挂了小红旗、纸花和帽子的墙。",
-        vi: "Góc trang trí nón lá, hoa giấy và 5 Điều Bác Hồ dạy của lớp."
+        vi: "Góc trang trí nón lá, hoa giấy và 5 Điều Bác Hồ dạy."
       }
     },
     {
@@ -542,8 +542,8 @@ const SITE_DATA = {
         vi: "Tường ảnh tư liệu"
       },
       note: {
-        zh: "墙上有老照片，桌子上有小房子模型。",
-        vi: "Ảnh tư liệu đen trắng treo cạnh mô hình Chùa Một Cột."
+        zh: "墙上有老照片，桌子上有学生做的手工模型。",
+        vi: "Ảnh tư liệu đen trắng treo cạnh mô hình thủ công."
       }
     },
     {
@@ -551,8 +551,8 @@ const SITE_DATA = {
       category: "dac-sac",
       src: "assets/04-dac-sac/12-goc-doc-lap-tu-do.jpg",
       title: {
-        zh: "班里文化角",
-        vi: "Góc Độc lập – Tự do"
+        zh: "胡志明文化空间",
+        vi: "Không gian văn hóa Hồ Chí Minh"
       },
       note: {
         zh: "学生们自己做的字和照片放在桌子上。",
@@ -564,12 +564,12 @@ const SITE_DATA = {
       category: "dac-sac",
       src: "assets/04-dac-sac/13-ban-do-viet-nam-thu-cong.jpg",
       title: {
-        zh: "越南地图",
-        vi: "Bản đồ Việt Nam thủ công"
+        zh: "用瓶盖做的越南地图",
+        vi: "Bản đồ Việt Nam làm bằng nắp chai"
       },
       note: {
-        zh: "学生们用花和红纸做的越南地图。",
-        vi: "Bản đồ Việt Nam có Hoàng Sa, Trường Sa làm bằng hoa giấy."
+        zh: "学生们用瓶盖做的越南地图。",
+        vi: "Bản đồ Việt Nam có Hoàng Sa, Trường Sa làm bằng nắp chai."
       }
     },
     {
@@ -577,12 +577,12 @@ const SITE_DATA = {
       category: "dac-sac",
       src: "assets/04-dac-sac/14-khong-gian-hcm-sang-tao.jpg",
       title: {
-        zh: "照片板子",
-        vi: "Bảng trưng bày hình cuộn phim"
+        zh: "胡志明文化空间",
+        vi: "Không gian văn hóa HCM"
       },
       note: {
-        zh: "学生们用红纸和照片做的板子。",
-        vi: "Bảng trưng bày làm kiểu cuộn phim trong Không gian văn hóa HCM."
+        zh: "班里的胡志明文化空间。",
+        vi: "Không gian văn hóa Hồ Chí Minh của lớp."
       }
     },
 
